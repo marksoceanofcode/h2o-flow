@@ -1,8 +1,8 @@
 {
   "name": "h2o-flow",
-  "description": "It's water with floride.",
+  "description": "It's water with fluoride.",
   "displayName": "H2O Flow",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packageManager": "pnpm@11.15.1",
   "private": false,
   "publisher": "marksoceanofcode",
